@@ -12,12 +12,45 @@
       "numero": "00",
       "titulo": "Resta-21",
       "categoria": "Atividade",
-      "techTags": ["github-pages", "tutorial"],
+      "techTags": [
+        "github-pages",
+        "tutorial"
+      ],
       "data": "2026-10-02",
       "resumo": "Resta-21 com modo duelo utilizando de um bot para o crupiê.",
-      "conteudo": "A atualização feita por mim se refere a adição de um modo de luta contra bot em campanha. O nome interno é chalenge, porém preferi chamarde duelo na start screen",
+      "conteudo": "A atualização feita por mim se refere a adição de um modo de luta contra bot em campanha. O nome interno é chalenge, porém preferi chamarde duelo na start screen. Estou repostando pois, aparentemente, esta postagem foi perdida quando pus a postagem anterior.",
       "link": "https://github.com/DEVLogus-byte/Blackjack-Resta-21_em_godot/tree/main",
       "criadoEm": 1
+    },
+    {
+      "titulo": "Noites Cabulosas (Demo)",
+      "numero": "02",
+      "categoria": "Análise de Jogo",
+      "data": "2026-10-22",
+      "techTags": [
+        "Godot"
+      ],
+      "resumo": "O jogo se passa em uma mansão tomada pelos capangas do lampião.",
+      "videoUrl": "",
+      "conteudo": "Este é o link para o Itch.io: https://devlogus.itch.io/noites-cabulosas-demo",
+      "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste",
+      "id": "act-1792697009912-225",
+      "criadoEm": 1792697009912
+    },
+    {
+      "titulo": "Noites Cabulosas (Demo 2)",
+      "numero": "03",
+      "categoria": "Análise de Jogo",
+      "data": "2026-11-18",
+      "techTags": [
+        "GDscript"
+      ],
+      "resumo": "Infelizmente não poderei disponibilizar todos os arquivos do jogo pois o github não permitiu exportar alguns, aparentemente pelo tamanho deles, mas consegui exportar o executável, então vou disponibilizá-lo e possivelmente passar o link do drive com os arquivos do jogo em outro post.",
+      "videoUrl": "",
+      "conteudo": "link do itch.io: https://devlogus.itch.io/noites-cabulosas-demo-2",
+      "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste/tree/Demo-2",
+      "id": "act-1794999647053-995",
+      "criadoEm": 1794999647053
     }
   ]
 }
