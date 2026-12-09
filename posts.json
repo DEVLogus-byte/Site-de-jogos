@@ -8,65 +8,77 @@
   },
   "activities": [
     {
-      "id": "seed-1",
-      "numero": "00",
-      "titulo": "Resta-21",
-      "categoria": "Atividade",
-      "techTags": [
-        "github-pages",
-        "tutorial"
-      ],
+      "titulo": "Resta-21 com modo duelo utilizando de um bot para o crupiê.",
+      "numero": "01",
+      "categoria": "Análise de Jogo",
       "data": "2026-10-02",
+      "techTags": [],
       "resumo": "Resta-21 com modo duelo utilizando de um bot para o crupiê.",
+      "videoUrl": "",
       "conteudo": "A atualização feita por mim se refere a adição de um modo de luta contra bot em campanha. O nome interno é chalenge, porém preferi chamarde duelo na start screen. Estou repostando pois, aparentemente, esta postagem foi perdida quando pus a postagem anterior.",
       "link": "https://github.com/DEVLogus-byte/Blackjack-Resta-21_em_godot/tree/main",
-      "criadoEm": 1
+      "id": "act-1796822788765-607",
+      "criadoEm": 1796822788765
     },
     {
-      "titulo": "Noites Cabulosas (Demo)",
+      "titulo": "Noites Cabulosas (Demo 1)",
       "numero": "02",
-      "categoria": "Análise de Jogo",
+      "categoria": "Protótipo",
       "data": "2026-10-22",
       "techTags": [
-        "Godot"
+        "GDscript"
       ],
       "resumo": "O jogo se passa em uma mansão tomada pelos capangas do lampião.",
       "videoUrl": "",
       "conteudo": "Este é o link para o Itch.io: https://devlogus.itch.io/noites-cabulosas-demo",
-      "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste",
-      "id": "act-1792697009912-225",
-      "criadoEm": 1792697009912
+      "link": "ttps://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste",
+      "id": "act-1796822874380-167",
+      "criadoEm": 1796822874380
     },
     {
       "titulo": "Noites Cabulosas (Demo 2)",
       "numero": "03",
-      "categoria": "Análise de Jogo",
+      "categoria": "Protótipo",
       "data": "2026-11-18",
       "techTags": [
-        "GDscript"
+        "GDScript"
       ],
       "resumo": "Infelizmente não poderei disponibilizar todos os arquivos do jogo pois o github não permitiu exportar alguns, aparentemente pelo tamanho deles, mas consegui exportar o executável, então vou disponibilizá-lo e possivelmente passar o link do drive com os arquivos do jogo em outro post.",
       "videoUrl": "",
       "conteudo": "link do itch.io: https://devlogus.itch.io/noites-cabulosas-demo-2",
       "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste/tree/Demo-2",
-      "id": "act-1794999647053-995",
-      "criadoEm": 1794999647053
-    }
+      "id": "act-1796822949427-115",
+      "criadoEm": 1796822949427
+    },
     {
       "titulo": "Noites Cabulosas V7",
       "numero": "04",
       "categoria": "Análise de Jogo",
       "data": "2026-12-09",
       "techTags": [
-        "Godot"
+        "GDscript"
       ],
       "resumo": "O jogo se passa em uma mansão tomada pelos capangas do lampião.",
       "videoUrl": "",
       "conteudo": "Link para o Itch.io: https://devlogus.itch.io/noites-cabulosas-v7",
       "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste",
-      "id": "act-1796820848796-590",
-      "criadoEm": 1796820848796
+      "id": "act-1796822990304-807",
+      "criadoEm": 1796822990304
     },
-
+    {
+      "titulo": "Noites Cabulosas (Drive)",
+      "numero": "05",
+      "categoria": "Análise de Jogo",
+      "data": "2026-12-09",
+      "techTags": [
+        "GDscript"
+      ],
+      "resumo": "Arquivos no drive",
+      "videoUrl": "",
+      "conteudo": "Caso os arquivos no github não funcionem este drive deve ser suficiente.",
+      "link": "https://drive.google.com/drive/folders/1tTPAuB7feaJhlk2iFO265DFkW9zIQvMJ?usp=sharing",
+      "id": "act-1796823128813-507",
+      "criadoEm": 1796823128813
+    }
   ]
 }
