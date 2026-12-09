@@ -52,5 +52,21 @@
       "id": "act-1794999647053-995",
       "criadoEm": 1794999647053
     }
+    {
+      "titulo": "Noites Cabulosas V7",
+      "numero": "04",
+      "categoria": "Análise de Jogo",
+      "data": "2026-12-09",
+      "techTags": [
+        "Godot"
+      ],
+      "resumo": "O jogo se passa em uma mansão tomada pelos capangas do lampião.",
+      "videoUrl": "",
+      "conteudo": "Link para o Itch.io: https://devlogus.itch.io/noites-cabulosas-v7",
+      "link": "https://github.com/DEVLogus-byte/Noites-cabulosas-no-nordeste",
+      "id": "act-1796820848796-590",
+      "criadoEm": 1796820848796
+    },
+
   ]
 }
