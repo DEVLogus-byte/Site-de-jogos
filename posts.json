@@ -76,9 +76,22 @@
       "resumo": "Arquivos no drive",
       "videoUrl": "",
       "conteudo": "Caso os arquivos no github não funcionem este drive deve ser suficiente.",
-      "link": "https://drive.google.com/file/d/16moy6kbSzM5Jmar5jDt5h_CG2vJqEnJW/view?usp=sharing",
+      "link": "https://drive.google.com/drive/folders/1tTPAuB7feaJhlk2iFO265DFkW9zIQvMJ?usp=sharing",
       "id": "act-1796823128813-507",
       "criadoEm": 1796823128813
+    },
+    {
+      "titulo": "Noites Cabulosas GDD",
+      "numero": "06",
+      "categoria": "Sprint / Retrospectiva",
+      "data": "2026-12-10",
+      "techTags": [],
+      "resumo": "GDD com informações e um resumo do jogo",
+      "videoUrl": "",
+      "conteudo": "O Link do Drive está anexado abaixo",
+      "link": "https://drive.google.com/file/d/1RV1Oqq_9rIRsJ7riAPawdSmDEn_NPWaj/view?usp=sharing",
+      "id": "act-1796929968786-934",
+      "criadoEm": 1796929968786
     }
   ]
 }
